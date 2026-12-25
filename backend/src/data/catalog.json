@@ -1,0 +1,380 @@
+[
+  {
+    "id": "chopin-op9-1",
+    "title": "Nocturne in B-flat minor, Op. 9 No. 1",
+    "artist": "Frédéric Chopin",
+    "album": "Nocturnes and Waltzes",
+    "durationSeconds": 337,
+    "streamUrl": "https://archive.org/download/musopen-chopin/NocturneOp.9No.1InBFlatMinor.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 7463936,
+    "artworkPath": "/artwork/chopin-op9-1.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Musopen, The Complete Chopin Collection",
+    "sourcePage": "https://archive.org/details/musopen-chopin",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "chopin-op9-2",
+    "title": "Nocturne in E-flat major, Op. 9 No. 2",
+    "artist": "Frédéric Chopin",
+    "album": "Nocturnes and Waltzes",
+    "durationSeconds": 276,
+    "streamUrl": "https://archive.org/download/musopen-chopin/Nocturne%20Op.%209%20no.%202%20in%20E%20flat%20major.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 5354496,
+    "artworkPath": "/artwork/chopin-op9-2.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Musopen, The Complete Chopin Collection",
+    "sourcePage": "https://archive.org/details/musopen-chopin",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "chopin-op9-3",
+    "title": "Nocturne in B major, Op. 9 No. 3",
+    "artist": "Frédéric Chopin",
+    "album": "Nocturnes and Waltzes",
+    "durationSeconds": 417,
+    "streamUrl": "https://archive.org/download/musopen-chopin/NocturneOp.9No.3.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 7330304,
+    "artworkPath": "/artwork/chopin-op9-3.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Musopen, The Complete Chopin Collection",
+    "sourcePage": "https://archive.org/details/musopen-chopin",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "chopin-op27-2",
+    "title": "Nocturne in D-flat major, Op. 27 No. 2",
+    "artist": "Frédéric Chopin",
+    "album": "Nocturnes and Waltzes",
+    "durationSeconds": 377,
+    "streamUrl": "https://archive.org/download/musopen-chopin/NocturneOp27No2.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 7491584,
+    "artworkPath": "/artwork/chopin-op27-2.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Musopen, The Complete Chopin Collection",
+    "sourcePage": "https://archive.org/details/musopen-chopin",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "chopin-op48-1",
+    "title": "Nocturne in C minor, Op. 48 No. 1",
+    "artist": "Frédéric Chopin",
+    "album": "Nocturnes and Waltzes",
+    "durationSeconds": 379,
+    "streamUrl": "https://archive.org/download/musopen-chopin/Nocturne%20Op.%2048%20no.%201%20in%20C%20minor.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 6243328,
+    "artworkPath": "/artwork/chopin-op48-1.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Musopen, The Complete Chopin Collection",
+    "sourcePage": "https://archive.org/details/musopen-chopin",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "chopin-op55-1",
+    "title": "Nocturne in F minor, Op. 55 No. 1",
+    "artist": "Frédéric Chopin",
+    "album": "Nocturnes and Waltzes",
+    "durationSeconds": 316,
+    "streamUrl": "https://archive.org/download/musopen-chopin/Nocturne%20Op.%2055%20no.%201%20in%20F%20minor.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 5023232,
+    "artworkPath": "/artwork/chopin-op55-1.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Musopen, The Complete Chopin Collection",
+    "sourcePage": "https://archive.org/details/musopen-chopin",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "chopin-op72-1",
+    "title": "Nocturne in E minor, Op. 72 No. 1",
+    "artist": "Frédéric Chopin",
+    "album": "Nocturnes and Waltzes",
+    "durationSeconds": 272,
+    "streamUrl": "https://archive.org/download/musopen-chopin/NocturneOp.72No.1InEMinor.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 4678144,
+    "artworkPath": "/artwork/chopin-op72-1.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Musopen, The Complete Chopin Collection",
+    "sourcePage": "https://archive.org/details/musopen-chopin",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "chopin-op64-2",
+    "title": "Waltz in C-sharp minor, Op. 64 No. 2",
+    "artist": "Frédéric Chopin",
+    "album": "Nocturnes and Waltzes",
+    "durationSeconds": 230,
+    "streamUrl": "https://archive.org/download/musopen-chopin/Waltz%20Op.%2064%20no.%202%20in%20C%20sharp%20minor.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 5126656,
+    "artworkPath": "/artwork/chopin-op64-2.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Musopen, The Complete Chopin Collection",
+    "sourcePage": "https://archive.org/details/musopen-chopin",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "chopin-op64-1",
+    "title": "Minute Waltz, Op. 64 No. 1",
+    "artist": "Frédéric Chopin",
+    "album": "Nocturnes and Waltzes",
+    "durationSeconds": 107,
+    "streamUrl": "https://archive.org/download/musopen-chopin/Waltz%20Op.%2064%20no.%201%20in%20D%20flat%20major.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 2489344,
+    "artworkPath": "/artwork/chopin-op64-1.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Musopen, The Complete Chopin Collection",
+    "sourcePage": "https://archive.org/details/musopen-chopin",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "goldberg-aria",
+    "title": "Aria",
+    "artist": "Kimiko Ishizaka",
+    "album": "Open Goldberg Variations",
+    "durationSeconds": 299,
+    "streamUrl": "https://archive.org/download/OpenGoldbergVariations/Kimiko%20Ishizaka%20-%20J.S.%20Bach-%20-Open-%20Goldberg%20Variations%2C%20BWV%20988%20(Piano)%20-%2001%20Aria.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 5849600,
+    "artworkPath": "/artwork/goldberg-aria.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Kimiko Ishizaka, The Open Goldberg Variations (J.S. Bach, BWV 988)",
+    "sourcePage": "https://archive.org/details/OpenGoldbergVariations",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "goldberg-01",
+    "title": "Variation 1",
+    "artist": "Kimiko Ishizaka",
+    "album": "Open Goldberg Variations",
+    "durationSeconds": 115,
+    "streamUrl": "https://archive.org/download/OpenGoldbergVariations/Kimiko%20Ishizaka%20-%20J.S.%20Bach-%20-Open-%20Goldberg%20Variations%2C%20BWV%20988%20(Piano)%20-%2002%20Variatio%201%20a%201%20Clav..mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 2637824,
+    "artworkPath": "/artwork/goldberg-01.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Kimiko Ishizaka, The Open Goldberg Variations (J.S. Bach, BWV 988)",
+    "sourcePage": "https://archive.org/details/OpenGoldbergVariations",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "goldberg-05",
+    "title": "Variation 5",
+    "artist": "Kimiko Ishizaka",
+    "album": "Open Goldberg Variations",
+    "durationSeconds": 94,
+    "streamUrl": "https://archive.org/download/OpenGoldbergVariations/Kimiko%20Ishizaka%20-%20J.S.%20Bach-%20-Open-%20Goldberg%20Variations%2C%20BWV%20988%20(Piano)%20-%2006%20Variatio%205%20a%201%20ovvero%202%20Clav..mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 2113024,
+    "artworkPath": "/artwork/goldberg-05.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Kimiko Ishizaka, The Open Goldberg Variations (J.S. Bach, BWV 988)",
+    "sourcePage": "https://archive.org/details/OpenGoldbergVariations",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "goldberg-07",
+    "title": "Variation 7",
+    "artist": "Kimiko Ishizaka",
+    "album": "Open Goldberg Variations",
+    "durationSeconds": 132,
+    "streamUrl": "https://archive.org/download/OpenGoldbergVariations/Kimiko%20Ishizaka%20-%20J.S.%20Bach-%20-Open-%20Goldberg%20Variations%2C%20BWV%20988%20(Piano)%20-%2008%20Variatio%207%20a%201%20ovvero%202%20Clav..mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 2668032,
+    "artworkPath": "/artwork/goldberg-07.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Kimiko Ishizaka, The Open Goldberg Variations (J.S. Bach, BWV 988)",
+    "sourcePage": "https://archive.org/details/OpenGoldbergVariations",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "goldberg-13",
+    "title": "Variation 13",
+    "artist": "Kimiko Ishizaka",
+    "album": "Open Goldberg Variations",
+    "durationSeconds": 254,
+    "streamUrl": "https://archive.org/download/OpenGoldbergVariations/Kimiko%20Ishizaka%20-%20J.S.%20Bach-%20-Open-%20Goldberg%20Variations%2C%20BWV%20988%20(Piano)%20-%2014%20Variatio%2013%20a%202%20Clav..mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 5013504,
+    "artworkPath": "/artwork/goldberg-13.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Kimiko Ishizaka, The Open Goldberg Variations (J.S. Bach, BWV 988)",
+    "sourcePage": "https://archive.org/details/OpenGoldbergVariations",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "goldberg-30",
+    "title": "Variation 30, Quodlibet",
+    "artist": "Kimiko Ishizaka",
+    "album": "Open Goldberg Variations",
+    "durationSeconds": 121,
+    "streamUrl": "https://archive.org/download/OpenGoldbergVariations/KimikoIshizaka-J.s.Bach--open-GoldbergVariationsBwv988piano-30Variatio30A1Clav.Quodlibet.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 2658304,
+    "artworkPath": "/artwork/goldberg-30.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Kimiko Ishizaka, The Open Goldberg Variations (J.S. Bach, BWV 988)",
+    "sourcePage": "https://archive.org/details/OpenGoldbergVariations",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "goldberg-dacapo",
+    "title": "Aria da Capo",
+    "artist": "Kimiko Ishizaka",
+    "album": "Open Goldberg Variations",
+    "durationSeconds": 170,
+    "streamUrl": "https://archive.org/download/OpenGoldbergVariations/KimikoIshizaka-J.s.Bach--open-GoldbergVariationsBwv988piano-31AriaDaCapoEFine.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 3335680,
+    "artworkPath": "/artwork/goldberg-dacapo.png",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "attribution": "Kimiko Ishizaka, The Open Goldberg Variations (J.S. Bach, BWV 988)",
+    "sourcePage": "https://archive.org/details/OpenGoldbergVariations",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "ascent-01",
+    "title": "Ascent",
+    "artist": "Scrap Heap",
+    "album": "Ascent",
+    "durationSeconds": 147,
+    "streamUrl": "https://archive.org/download/ascent/01-ascent.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 3233280,
+    "artworkPath": "/artwork/ascent-01.png",
+    "license": {
+      "name": "Public Domain",
+      "url": "https://creativecommons.org/licenses/publicdomain/"
+    },
+    "attribution": "Scrap Heap, Ascent (Album-a-Day project)",
+    "sourcePage": "https://archive.org/details/ascent",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "ascent-05",
+    "title": "Rift",
+    "artist": "Scrap Heap",
+    "album": "Ascent",
+    "durationSeconds": 146,
+    "streamUrl": "https://archive.org/download/ascent/05-rift.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 3688448,
+    "artworkPath": "/artwork/ascent-05.png",
+    "license": {
+      "name": "Public Domain",
+      "url": "https://creativecommons.org/licenses/publicdomain/"
+    },
+    "attribution": "Scrap Heap, Ascent (Album-a-Day project)",
+    "sourcePage": "https://archive.org/details/ascent",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "ascent-06",
+    "title": "Cinders",
+    "artist": "Scrap Heap",
+    "album": "Ascent",
+    "durationSeconds": 127,
+    "streamUrl": "https://archive.org/download/ascent/06-cinders.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 3530752,
+    "artworkPath": "/artwork/ascent-06.png",
+    "license": {
+      "name": "Public Domain",
+      "url": "https://creativecommons.org/licenses/publicdomain/"
+    },
+    "attribution": "Scrap Heap, Ascent (Album-a-Day project)",
+    "sourcePage": "https://archive.org/details/ascent",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "ascent-07",
+    "title": "Shoreline",
+    "artist": "Scrap Heap",
+    "album": "Ascent",
+    "durationSeconds": 172,
+    "streamUrl": "https://archive.org/download/ascent/07-shoreline.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 4290560,
+    "artworkPath": "/artwork/ascent-07.png",
+    "license": {
+      "name": "Public Domain",
+      "url": "https://creativecommons.org/licenses/publicdomain/"
+    },
+    "attribution": "Scrap Heap, Ascent (Album-a-Day project)",
+    "sourcePage": "https://archive.org/details/ascent",
+    "offlinePermission": "allowed"
+  },
+  {
+    "id": "ascent-08",
+    "title": "Twinkling Twilight",
+    "artist": "Scrap Heap",
+    "album": "Ascent",
+    "durationSeconds": 187,
+    "streamUrl": "https://archive.org/download/ascent/08-twinkling_twilight.mp3",
+    "mimeType": "audio/mpeg",
+    "sizeBytes": 4967424,
+    "artworkPath": "/artwork/ascent-08.png",
+    "license": {
+      "name": "Public Domain",
+      "url": "https://creativecommons.org/licenses/publicdomain/"
+    },
+    "attribution": "Scrap Heap, Ascent (Album-a-Day project)",
+    "sourcePage": "https://archive.org/details/ascent",
+    "offlinePermission": "allowed"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "name": "nocturne-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch --import tsx src/local.ts",
+    "start": "node --env-file-if-exists=.env --import tsx src/local.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "catalog": "tsx scripts/build-catalog.ts",
+    "artwork": "tsx scripts/build-artwork.ts",
+    "icons": "tsx scripts/build-icons.ts"
+  },
+  "engines": {
+    "node": ">=22.9 <25"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
